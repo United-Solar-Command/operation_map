@@ -1,175 +1,3 @@
-GenericEntity Arsenal_Tents_01 {
- components {
-  RplComponent "{6632F8BD05499074}" {
-  }
-  Hierarchy "{6632F8BD061A6604}" {
-  }
- }
- coords 4814.832 28.406 11747.94
- {
-  StaticModelEntity : "{2D303C505CC6576A}Prefabs/Structures/Military/Camps/TentUSSR_01/TentUSSR_01_camonet_foundation.et" {
-   coords -10.111 -0.082 3.439
-   angles 0 155.798 0
-   {
-    $grp GenericEntity : "{0A937CCB0D4996E2}PrefabsEditable/Auto/Props/Military/Arsenal/AmmoBoxes/US/E_AmmoBoxArsenal_Explosives_US.et" {
-     {
-      coords 2.014 0.171 1.955
-      angles 0 -90.832 0
-     }
-     {
-      coords -2.114 0.171 1.966
-      angles 0 88.735 0
-     }
-    }
-    $grp GenericEntity : "{0D5E512CAED58B5C}PrefabsEditable/Auto/Props/Military/Arsenal/AmmoBoxes/US/E_AmmoBoxArsenal_Launcher_US.et" {
-     {
-      coords 2.127 0.184 0.046
-      angles 0 -88.471 0
-     }
-     {
-      coords -2.122 0.184 0.161
-      angles 0 91.414 0
-     }
-    }
-    $grp GenericEntity : "{CE74212FD2C25533}PrefabsEditable/Auto/Props/Military/Arsenal/AmmoBoxes/US/E_AmmoBoxArsenal_Equipment_US.et" {
-     {
-      components {
-       SCR_EditableSystemComponent "{58DCB53266D0B11A}" {
-        m_bVisible 0
-       }
-      }
-      coords -2.01 0.173 -1.802
-      angles 0 92.051 0
-     }
-     {
-      components {
-       SCR_EditableSystemComponent "{58DCB53266D0B11A}" {
-        m_bVisible 0
-       }
-      }
-      coords 2.262 0.173 -1.924
-      angles 0 -93.497 0
-     }
-    }
-   }
-  }
-  StaticModelEntity : "{942358281B820A96}Prefabs/Structures/Military/Camps/TentUSSR_01/TentUSSRMedical_01_foundation.et" {
-   coords 9.578 0.134 2.901
-   angles 0 -160.432 0
-   {
-    SCR_DestructibleBuildingEntity {
-     ID "5A5344E1BED63C5B"
-     {
-      GenericEntity {
-       ID "5EE8A819345602B2"
-      }
-     }
-    }
-    $grp GenericEntity : "{A18D9C677F47AC1C}PrefabsEditable/Auto/Props/Military/Arsenal/AmmoBoxes/US/E_AmmoBoxArsenal_Medical_US.et" {
-     {
-      components {
-       SCR_EditableSystemComponent "{58DCB53266A34FBD}" {
-        m_bVisible 0
-       }
-      }
-      coords -2.401 0.174 -0.045
-      angles 0 89.759 0
-     }
-     {
-      components {
-       SCR_EditableSystemComponent "{58DCB53266A34FBD}" {
-        m_bVisible 0
-       }
-      }
-      coords 2.176 0.174 -0.024
-      angles 0 -89.568 0
-     }
-    }
-   }
-  }
-  StaticModelEntity : "{94FB3A1BFFFF1A19}Prefabs/Structures/Military/Camps/TentUS_01/TentUS_01_Assembled_foundation.et" {
-   coords -0.02 0 4.58
-   {
-    $grp GenericEntity : "{2071368D6BD5B08A}PrefabsEditable/Auto/Systems/Arsenal/ArsenalBoxes/ENFORCERS/E_Enforcers_Arsenal_Box.et" {
-     {
-      components {
-       SCR_EditableSystemComponent "{6086B9CA81461294}" {
-        Enabled 0
-       }
-      }
-      coords -2.431 0.149 3.594
-      angles 0 90 0
-     }
-     {
-      components {
-       SCR_EditableSystemComponent "{6086B9CA81461294}" {
-        Enabled 0
-       }
-      }
-      coords -2.431 0.149 1.163
-      angles 0 90 0
-     }
-     {
-      components {
-       SCR_EditableSystemComponent "{6086B9CA81461294}" {
-        Enabled 0
-       }
-      }
-      coords -2.431 0.149 -1.203
-      angles 0 90 0
-     }
-    }
-    $grp GenericEntity : "{5158589339A69326}PrefabsEditable/Auto/Systems/Arsenal/ArsenalBoxes/ENFORCERS/1MB_Arsenal_Box.et" {
-     {
-      coords 2.018 0.136 -1.768
-      angles 0 -87.801 0
-     }
-     {
-      coords 2.115 0.127 0.784
-      angles 0 -87.801 0
-     }
-     {
-      coords 2.218 0.12 3.447
-      angles 0 -87.801 0
-     }
-    }
-    SCR_DestructibleEntity : "{6C19A4BF55DC88AD}PrefabsEditable/Auto/Props/Core/E_Crate.et" {
-     coords -0.664 0.138 5.271
-     angles 0 165 0
-     {
-      SCR_DestructibleEntity : "{2CEB5C5284A00E6A}PrefabsEditable/Auto/Props/Core/E_Blue_Barrel.et" {
-       coords 0.992 0.009 -0.734
-       angles 0 -165 0
-      }
-      $grp SCR_DestructibleEntity : "{6C19A4BF55DC88AD}PrefabsEditable/Auto/Props/Core/E_Crate.et" {
-       {
-        coords 0 0.612 0
-       }
-       {
-        coords -2.583 -0.008 0.713
-        angles 0 -175.97 0
-       }
-      }
-      SCR_DestructibleEntity : "{8A9DE19079CF2118}PrefabsEditable/Auto/Props/Core/E_Grey_Barrel.et" {
-       coords 1.565 0.014 -0.838
-       angles 0 165 0
-      }
-      $grp SCR_DestructibleEntity : "{8D9264ACC2629F84}PrefabsEditable/Auto/Props/Core/E_Long_Crate_01.et" {
-       {
-        coords -2.021 0.679 0.43
-        angles 0 15.127 -6.695
-       }
-       {
-        coords -1.301 -0.001 0.196
-        angles 0 -165 0
-       }
-      }
-     }
-    }
-   }
-  }
- }
-}
 $grp GameEntity : "{172CE672EB519473}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LightPrefabs/Lamp02GM.et" {
  {
   coords 4929.148 36.521 11761.791
@@ -182,7 +10,7 @@ $grp GameEntity : "{172CE672EB519473}Prefabs/Structures/Infrastructure/Lamps/Lam
  }
 }
 SCR_SpawnPoint : "{1C931F1455FB5736}PrefabsEditable/SpawnPoints/E_SpawnPoint_ENFORCERS.et" {
- coords 4818.434 28.509 11727.042
+ coords 4828.458 28.509 11727.042
  m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
   Name "Airbase"
  }
@@ -198,18 +26,27 @@ $grp SCR_DestructibleBuildingEntity : "{C526728F8920399A}Prefabs/Structures/Mili
    GenericEntity {
     ID "570880A30752F475"
     components {
+     SlidingDoorComponent "{660A673428B2DFDB}" {
+      Enabled 1
+      FakeDoor 0
+     }
      ActionsManagerComponent "{F32B667C3C823800}" {
       Enabled 1
      }
     }
+    coords 0 0 0
    }
    GenericEntity {
     ID "570880A30752F592"
     components {
+     SlidingDoorComponent "{660A63ACECD5F48F}" {
+      Enabled 1
+     }
      ActionsManagerComponent "{F32B667C3C823800}" {
       Enabled 1
      }
     }
+    coords 0 0 0
    }
    GenericEntity {
     ID "570880A30752F5D1"

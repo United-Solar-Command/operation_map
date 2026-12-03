@@ -1,7 +1,7 @@
 $grp GenericEntity : "{3EDE2976263D17B2}Prefabs/Structures/Infrastructure/Roads/Runway/Runway_Num2.et" {
  pad2num2 {
   coords 4875.813 28.622 11797.604
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
  pad3num3 {
@@ -11,7 +11,7 @@ $grp GenericEntity : "{3EDE2976263D17B2}Prefabs/Structures/Infrastructure/Roads/
    }
   }
   coords 4875.813 28.622 11832.417
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
  pad4num4 {
@@ -21,32 +21,32 @@ $grp GenericEntity : "{3EDE2976263D17B2}Prefabs/Structures/Infrastructure/Roads/
    }
   }
   coords 4875.813 28.622 11866.088
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
 }
 GenericEntity pad1num1 : "{528A1D969AF9989C}Prefabs/Structures/Infrastructure/Roads/Runway/Runway_Num1.et" {
- coords 4927.169 28.791 11759.433
- angleY 90
+ coords 4909.746 28.631 11757.291
+ angles 0 90 0
 }
 $grp GenericEntity : "{B716516F961C0FF7}Prefabs/Structures/Infrastructure/Roads/Runway/Runway_Num0.et" {
  pad1num0 {
-  coords 4927.169 28.791 11764.232
-  angleY 90
+  coords 4909.746 28.631 11762.091
+  angles 0 90 0
  }
  pad2num0 {
   coords 4875.813 28.622 11803.616
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
  pad3num0 {
   coords 4875.813 28.622 11838.431
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
  pad4num0 {
   coords 4875.813 28.622 11873.147
-  angleY 90
+  angles 0 90 0
   scale 1.5
  }
 }
@@ -57,7 +57,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0.001 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -71,7 +71,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -85,7 +85,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0.001 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -99,7 +99,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -113,7 +113,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -127,7 +127,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -141,7 +141,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -155,7 +155,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -169,7 +169,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"
@@ -183,7 +183,7 @@ $grp StaticModelEntity : "{C1873CADC253F79B}Prefabs/Structures/Airport/LightRunw
    GenericEntity {
     ID "5A046B03610CC35C"
     coords 0 0 0
-    angleY 180
+    angles 0 180 0
    }
    GenericEntity {
     ID "5A06B2512FD8E5D2"

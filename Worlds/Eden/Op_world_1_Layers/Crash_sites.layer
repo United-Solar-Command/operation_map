@@ -217,24 +217,6 @@ GenericEntity : "{0E9250157E5C64BF}Prefabs/Vehicles/Ships/Dropship/VehParts/Drop
  coords 5364.187 25.388 9186.099
  angles -4.168 20.688 -79.107
 }
-$grp GenericEntity : "{51FA720D4364EDF9}6522EAB7461F248C/Prefabs/Vehicles/Turrets/ObservationPost.et" {
- {
-  coords 5828.678 5.475 9838.134
- }
- {
-  coords 5732.592 14.134 9822.137
-  angles 0 -42.15 0
- }
- {
-  coords 5728.13 12.284 9714.654
- }
- {
-  coords 5723.391 13.64 9596.737
- }
- {
-  coords 5800.441 3.605 9540.515
- }
-}
 GenericEntity : "{738ABCED1BCF5826}Prefabs/Vehicles/Ships/Dropship/VehParts/Dropship_Engine_R.et" {
  coords 5382.311 25.867 9171.164
  angles -55.425 0 0

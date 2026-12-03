@@ -45,20 +45,6 @@ $grp GenericEntity {
   angles 0 32.097 0
  }
 }
-$grp ParticleEffectEntity {
- {
-  coords 6723.919 6.206 9637.607
-  EffectPath "{B073169BAA0BDD62}Particles/Logistics/Fire/Ammunition_Fire/Ammunition_Fire_Medium.ptc"
- }
- {
-  coords 6713.733 5.167 9637.579
-  EffectPath "{4325B2EB1B7E9A45}Particles/Logistics/Fire/Ammunition_Fire/Ammunition_Fire_Large.ptc"
- }
- {
-  coords 6721.181 6.206 9631.5
-  EffectPath "{B073169BAA0BDD62}Particles/Logistics/Fire/Ammunition_Fire/Ammunition_Fire_Medium.ptc"
- }
-}
 StaticModelEntity : "{472BE7BF1240C1CE}Prefabs/Compositions/Misc/SubCompositions/Utility/Helipad_Lights_US_01.et" {
  coords 6724.731 0.872 9634.748
 }

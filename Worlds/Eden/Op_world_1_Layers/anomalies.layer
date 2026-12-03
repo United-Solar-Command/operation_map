@@ -1,334 +1,24 @@
-$grp ParticleEffectEntity {
- {
-  coords 5742.776 8.884 9787.807
-  EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-  {
-   $grp ParticleEffectEntity {
-    {
-     coords 17.334 0 0.003
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 7.662 0 0.095
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 17.624 0 -1.66
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 4.794 0 0.501
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 17.624 0 -0.766
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 17.624 0 0.802
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 12.593 0 -1.044
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords -5.031 0 -0.278
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 12.303 0 -0.275
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 2.631 0 -0.184
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 12.593 0 -1.938
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords -0.237 0 0.223
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 12.593 0 0.523
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 18.36 0 -1.044
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 0.736 0 -0.278
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 18.07 0 -0.275
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 8.398 0 -0.184
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 18.36 0 -1.938
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 5.53 0 0.223
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 18.36 0 0.523
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 15.99 0 -1.044
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords -1.634 0 -0.278
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 15.7 0 -0.275
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 6.027 0 -0.184
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 15.99 0 -1.938
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 3.16 0 0.223
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 15.99 0 0.523
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 14.97 0 -1.044
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords -2.654 0 -0.278
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 14.68 0 -0.275
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 5.007 0 -0.184
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 14.97 0 -1.938
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-    {
-     coords 2.14 0 0.223
-     EffectPath "{A68549327CD67A2C}Prefabs/Systems/Fire/Fire_Large.ptc"
-    }
-    {
-     coords 14.97 0 0.523
-     EffectPath "{38F42D1BDF72D831}Prefabs/Systems/Fire/Fire_Small.ptc"
-    }
-   }
-  }
- }
- {
-  coords 5801.068 4.57 9796.396
-  EffectPath "{C7C126B8FC38B083}Particles/Smoke_Building_Shop.ptc"
-  {
-   $grp ParticleEffectEntity {
-    {
-     coords -0.105 0 7.424
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.609 0 -4.425
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.449 0 -0.536
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 8.131 0 5.769
-     EffectPath "{C7C126B8FC38B083}Particles/Smoke_Building_Shop.ptc"
-    }
-    {
-     coords 20.48 0 -9.689
-     angles 0 92.075 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.437 0 -8.685
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 20.48 0 -9.689
-     angles 0 92.075 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 0.973 0 -4.579
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 11.079 0 -5.035
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 4.17 0 -5.082
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 7.191 0 -5.201
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.449 0 -0.536
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.621 0 3.882
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 20.48 0 -9.689
-     angles 0 92.075 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 8.202 0 7.424
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.621 0 3.882
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.462 0 7.77
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords -3.993 0 7.258
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 4.314 0 7.258
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.609 0 -4.425
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.437 0 -8.685
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.462 0 7.77
-     angles 0 90.088 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords -0.105 0 7.424
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.462 0 7.259
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords -3.993 0 7.258
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 20.48 0 -9.689
-     angles 0 92.075 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 12.462 0 7.259
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 5.107 -0.02 -31.119
-     EffectPath "{B073169BAA0BDD62}Particles/Logistics/Fire/Ammunition_Fire/Ammunition_Fire_Medium.ptc"
-    }
-    {
-     coords -4.023 0 -4.579
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 15.339 0 -5.2
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 8.131 0 0
-     EffectPath "{C7C126B8FC38B083}Particles/Smoke_Building_Shop.ptc"
-    }
-    {
-     coords -4.264 0 -0.51
-     angles 0 -87.636 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 0 0 4.767
-     EffectPath "{C7C126B8FC38B083}Particles/Smoke_Building_Shop.ptc"
-    }
-    {
-     coords -4.264 0 -0.51
-     angles 0 -87.636 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords -4.013 0 5.572
-     angles 0 -87.636 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords -4.078 0 3.998
-     angles 0 -87.636 0
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 8.202 0 7.424
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 4.314 0 7.258
-     EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
-    }
-    {
-     coords 5.107 -0.02 -26.1
-     EffectPath "{B073169BAA0BDD62}Particles/Logistics/Fire/Ammunition_Fire/Ammunition_Fire_Medium.ptc"
-    }
-   }
-  }
- }
-}
 GenericEntity : "{0E3533EE196F01EC}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LampStreet_E_01_6m.et" {
  coords 5844.757 27.401 9734.157
  angles 50.363 -25.696 168.975
+}
+$grp GenericEntity : "{1112756E8A13445B}Prefabs/Props/Industrial/Pallets/Pallet_01_Pile.et" {
+ {
+  coords 5841.421 15.688 9784.104
+  angles -36.047 -12.167 62.773
+ }
+ {
+  coords 5851.853 7.541 9780.53
+  angles 0 -91.178 0
+ }
+ {
+  coords 5851.854 6.597 9780.479
+  angles 0 -91.178 0
+ }
+ {
+  coords 5851.833 8.946 9781.392
+  angles 0 -91.178 -91.443
+ }
 }
 $grp GenericEntity : "{7D52C517720EF2F5}Prefabs/Props/Industrial/BarrelMetal_01_blue.et" {
  {
@@ -404,6 +94,28 @@ $grp GenericEntity : "{ADE39FE043B89B0A}Prefabs/Props/Industrial/ConcretePanel_0
  {
   coords 5834.125 47.399 9728.688
   angles -54.205 17.706 86.931
+ }
+}
+$grp GenericEntity : "{D7F69BF7D2DCA0A8}Prefabs/Props/Industrial/Pallets/Pallet_01.et" {
+ {
+  coords 5850.277 8.554 9779.895
+  angles 0 53.901 0
+ }
+ {
+  coords 5847.215 13.55 9775.364
+  angles 0 -9.251 -57.714
+ }
+ {
+  coords 5841.997 18.178 9774.515
+  angles 31.474 -84.923 -99.087
+ }
+ {
+  coords 5844.008 23.795 9767.401
+  angles 6.549 -147.561 -122.037
+ }
+ {
+  coords 5839.504 35.102 9749.539
+  angles -16.864 81.058 30.876
  }
 }
 GenericEntity : "{E5C8E180652682BC}Prefabs/Props/Industrial/GasTank_01_base.et" {

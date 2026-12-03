@@ -1,209 +1,65 @@
-$grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3_Static.et" {
+$grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" {
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 6291.045 752.311 8818.065
+  coords 6091.515 752.311 9728.966
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 3494.621 961.382 9101.149
+  coords 3494.621 961.382 9457.47
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 4660.529 407.643 9307.422
+  coords 4660.529 407.643 9663.742
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 3336.234 495.385 8990.121
+  coords 3336.234 495.385 9346.441
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 4142.777 710.801 8637.271
+  coords 4142.777 710.801 8993.592
   scale 5
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 4528.955 628.09 9683.903
+  coords 4528.955 628.09 10040.224
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 3895.695 729.919 9449.272
+  coords 3895.695 729.919 9805.593
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 5374.469 527.089 9394.05
+  coords 5374.469 527.089 9750.37
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 7036.206 637.614 9506.04
+  coords 6463.573 637.614 10238.65
   angles 0 -44.981 0
   scale 2.438
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 5325.891 1463.189 6756.928
+  coords 5254.097 1508.192 8107.892
   angles 0 86.958 0
   scale 28.179
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 5677.254 367.287 10027.467
-  angles 0 -19.303 0
+  coords 5992.102 367.287 10519.294
+  angles 0 -46.891 0
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 5775.07 579.707 10150.914
-  angles 0 -19.303 0
+  coords 6021.628 579.707 10674.005
+  angles 0 -46.891 0
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 6033.303 313.981 9144.316
-  angles 0 -19.303 0
+  coords 5429.646 87.925 10522.456
+  angles 0 -77.66 0
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
-  coords 4990.699 216.199 9997.928
+  coords 4990.699 216.199 10354.248
   angles -8.3 -9.292 -3.603
   scale 0.8
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
   coords 4924.02 108.883 9065.094
   angles 0 -38.867 0
  }
  {
-  coords 7072.506 339.782 9446.735
+  coords 6357.799 339.782 9912.087
   angles 0 -75 0
  }
  {
-  components {
-   RigidBody "{689E41558924CED8}" {
-    Active Active
-    SimState Collision
-    ResponseIndex "Normal"
-    ModelGeometry 1
-    Static 1
-   }
-  }
   coords 6528.353 87.818 9574.283
   angles 0 -80.446 0
  }

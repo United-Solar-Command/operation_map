@@ -110,3 +110,18 @@ $grp GMFX_PrefabDeleterEntity : "{7FE7F344E4736699}Prefabs/Systems/Explosions/Pr
   m_fRadius 1000
  }
 }
+GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" {
+ components {
+  MeshObject "{60B3026A2C58EECC}" {
+   Materials {
+    MaterialAssignClass "{6B0746302636744D}" {
+     SourceMaterial "CorvetteF3"
+     AssignedMaterial "{312F652F8CC95EF9}Assets/Vehicles/F3_Corvette/Data/CorvetteF3_Enforcer.emat"
+    }
+   }
+  }
+ }
+ coords 4803.311 30.822 12225.976
+ angles 0 -85.099 0
+ scale 1.5
+}
