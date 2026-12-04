@@ -1,54 +1,6 @@
-$grp SCR_DestructibleEntity : "{6C19A4BF55DC88AD}PrefabsEditable/Auto/Props/Core/E_Crate.et" {
- {
-  coords 4837.128 28.707 11762.519
-  angles 0 115.173 0
- }
- {
-  coords 4836.936 28.707 11760.166
-  angles 0 75.885 0
- }
- {
-  coords 4837.083 28.707 11758.13
-  angles 0 90.157 0
- }
- {
-  coords 4837.04 28.706 11755.918
-  angles 0 -6.077 0
- }
- {
-  coords 4837.195 28.691 11754.049
-  angles 0 108.35 0
- }
-}
 SCR_IndestructibleEnvironmentalEntity : "{792C279BEA8DB8F4}Prefabs/NewParade/parade_terrain_02.et" {
  coords 4844.707 28.686 11766.029
  angles 0 90 0
-}
-$grp SCR_DestructibleEntity : "{8D9264ACC2629F84}PrefabsEditable/Auto/Props/Core/E_Long_Crate_01.et" {
- {
-  coords 4837.524 28.696 11766.904
-  angles 0 150.731 0
- }
- {
-  coords 4837.555 28.696 11768.532
-  angles 0 -120.75 0
- }
- {
-  coords 4837.586 28.696 11770.16
-  angles 0 -68.638 0
- }
- {
-  coords 4837.618 28.696 11771.835
-  angles 0 149.684 0
- }
- {
-  coords 4837.653 28.696 11773.654
-  angles 0 -170.21 0
- }
- {
-  coords 4838.204 28.696 11775.418
-  angles 0 -58.513 0
- }
 }
 $grp GenericEntity : "{963527D2A22A18C1}Prefabs/Structures/FlagPole_02/FlagPole_01_V1_Enforcers.et" {
  {

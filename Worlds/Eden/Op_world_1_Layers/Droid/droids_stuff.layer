@@ -32,7 +32,7 @@ $grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" 
  {
   coords 5254.097 1508.192 8107.892
   angles 0 86.958 0
-  scale 28.179
+  scale 30
  }
  {
   coords 5992.102 367.287 10519.294
@@ -43,12 +43,11 @@ $grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" 
   angles 0 -46.891 0
  }
  {
-  coords 5429.646 87.925 10522.456
-  angles 0 -77.66 0
+  coords 5799.732 108.6 10466.861
+  angles 0 -21.8 0
  }
  {
-  coords 4990.699 216.199 10354.248
-  angles -8.3 -9.292 -3.603
+  coords 5010.316 76.43 9943.695
   scale 0.8
  }
  {
