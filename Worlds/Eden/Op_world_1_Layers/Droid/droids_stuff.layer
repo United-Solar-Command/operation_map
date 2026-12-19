@@ -31,7 +31,7 @@ $grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" 
  }
  {
   coords 5254.097 1508.192 8107.892
-  angles 0 86.958 0
+  angles 0 5.388 0
   scale 30
  }
  {

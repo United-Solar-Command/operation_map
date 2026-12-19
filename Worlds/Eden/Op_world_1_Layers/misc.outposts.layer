@@ -383,6 +383,18 @@ GenericEntity : "{8F957E99D6BED742}PrefabsEditable/Auto/Props/Military/Furniture
  coords 4959.377 28.875 10631.271
  angles 0 73.045 0
 }
+$grp GenericEntity : "{B68DF9A61AFAA587}Prefabs/Vehicles/Ships/F3/F3_Static.et" {
+ {
+  coords 2641.173 163.061 11485.129
+  angles 0 82.136 0
+  scale 3.23
+ }
+ {
+  coords 2641.173 329.343 11249.515
+  angles 0 82.136 0
+  scale 3.23
+ }
+}
 $grp GenericEntity : "{C3F2F7B92EAB5A14}PrefabsEditable/Auto/Props/Military/Sandbags/E_Sandbag_01_wall_solid_plastic.et" {
  {
   coords 4910.502 28.93 10619.462
