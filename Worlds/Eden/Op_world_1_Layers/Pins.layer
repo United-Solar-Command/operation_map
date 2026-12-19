@@ -83,18 +83,6 @@ $grp StaticModelEntity : "{472BE7BF1240C1CE}Prefabs/Compositions/Misc/SubComposi
   angles 0 0.042 0
  }
 }
-$grp StaticModelEntity : "{60FC4D0A88486975}Prefabs/Compositions/Misc/radar-7x.et" {
- {
-  coords 1288.254 -0.523 11197.762
-  angles 0 -170.849 0
-  scale 4
- }
- {
-  coords 1676.891 -1.821 11273.445
-  angles 0 109.586 0
-  scale 4
- }
-}
 GenericEntity : "{7B26BC8FF435812E}Prefabs/Structures/Vanilla/ArmaTowerReforged.et" {
  coords 1103.661 37.025 11774.679
  angles 0 175.253 0

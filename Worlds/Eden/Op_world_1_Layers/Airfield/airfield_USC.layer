@@ -1,18 +1,23 @@
-SCR_IndestructibleEnvironmentalEntity : "{792C279BEA8DB8F4}Prefabs/NewParade/parade_terrain_02.et" {
- coords 4844.707 28.686 11766.029
- angles 0 90 0
+GenericEntity : "{83F9F106B5769A79}Prefabs/Props/Military/ParadeSetup_Large01.et" {
+ coords 4902.636 28.594 11664.156
+ angles 0 89.345 0
+ scale 2
 }
 $grp GenericEntity : "{963527D2A22A18C1}Prefabs/Structures/FlagPole_02/FlagPole_01_V1_Enforcers.et" {
  {
-  coords 4837.43 26.695 11780.701
-  scale 2
+  coords 4900.81 28.594 11675.673
+  angles 0 -0.675 0
  }
  {
-  coords 4837.43 26.695 11751.256
-  scale 2
+  coords 4906.786 28.594 11675.743
+  angles 0 -0.675 0
  }
  {
-  coords 4837.43 26.695 11765.692
-  scale 2
+  coords 4914.623 28.594 11675.836
+  angles 0 -0.675 0
+ }
+ {
+  coords 4894.53 28.594 11675.599
+  angles 0 -0.675 0
  }
 }

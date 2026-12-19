@@ -1,5 +1,6 @@
 SCR_SpawnPoint : "{1C931F1455FB5736}PrefabsEditable/SpawnPoints/E_SpawnPoint_ENFORCERS.et" {
- coords 4828.458 28.509 11727.042
+ coords 4828.458 28.509 11723.911
+ angles 0 180 0
  m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
   Name "Airbase"
  }
@@ -378,16 +379,6 @@ $grp SCR_DestructibleBuildingEntity : "{C526728F8920399A}Prefabs/Structures/Mili
      }
     }
    }
-   $grp GameEntity : "{172CE672EB519473}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LightPrefabs/Lamp02GM.et" {
-    {
-     coords -0.022 8.165 -11.869
-     angles 0 90 0
-    }
-    {
-     coords -0.023 8.165 -21.826
-     angles 0 90 0
-    }
-   }
    $grp StaticModelEntity : "{C1CE18FCDCE83CDE}Prefabs/Structures/BuildingParts/Entry/Doorstep_03_stairs.et" {
     {
      coords -17.004 -0.063 1.807
@@ -600,16 +591,6 @@ $grp SCR_DestructibleBuildingEntity : "{C526728F8920399A}Prefabs/Structures/Mili
      ActionsManagerComponent "{F32B667C3C823800}" {
       Enabled 0
      }
-    }
-   }
-   $grp GameEntity : "{172CE672EB519473}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LightPrefabs/Lamp02GM.et" {
-    {
-     coords -0.022 8.165 -11.869
-     angles 0 90 0
-    }
-    {
-     coords -0.023 8.165 -21.826
-     angles 0 90 0
     }
    }
    $grp StaticModelEntity : "{C1CE18FCDCE83CDE}Prefabs/Structures/BuildingParts/Entry/Doorstep_03_stairs.et" {
