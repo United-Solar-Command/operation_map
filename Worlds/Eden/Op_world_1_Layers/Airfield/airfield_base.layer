@@ -1,3 +1,209 @@
+GenericEntity Dropship_Crashed2 {
+ components {
+  MeshObject "{65856D561937028F}" {
+   Object "{7B697F93C0DA60B1}Assets/Vehicles/Dropship/Enforcer_Dropship_Body.xob"
+  }
+  RigidBody "{65856D560C219D5B}" {
+   SimState Collision
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords 4941.444 29.505 10601.487
+ angles -8.129 30.749 -11.565
+ {
+  $grp GenericEntity {
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.266 1.765 7.097
+    angles 11.092 -114.352 -8.477
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -1.446 2.388 6.556
+    angles 13.377 -60.101 3.917
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -2.553 2.503 3.922
+    angles 13.875 -71.455 1.234
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -2.936 2.45 1.393
+    angles 13.695 -87.294 -2.563
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -3.148 2.104 -1.292
+    angles 13.695 -87.294 -9.966
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -3.366 1.683 -3.751
+    angles 13.695 -87.294 -9.966
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -3.622 1.19 -6.633
+    angles 13.695 -87.294 -9.966
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -3.908 0.531 -9.275
+    angles 13.695 -87.294 -9.966
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -4.153 0.061 -12.018
+    angles 13.695 -87.294 -9.966
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.837 1.473 4.422
+    angles 13.49 -91.282 -3.501
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.797 1.035 1.482
+    angles 13.49 -91.282 -9.125
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.759 0.644 -1.026
+    angles 13.49 -91.282 -9.125
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.718 0.222 -3.725
+    angles 13.49 -91.282 -9.125
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.675 -0.215 -6.526
+    angles 13.49 -91.282 -9.125
+   }
+   {
+    components {
+     MeshObject "{668B02AED727A767}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 1.633 -0.648 -9.3
+    angles 13.49 -91.282 -9.125
+   }
+   {
+    components {
+     MeshObject "{668B02AE833C60D8}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -10.945 3.326 -1.188
+    angles 13.929 -76.595 -0.002
+   }
+   {
+    components {
+     MeshObject "{668B02AE8DF31FEF}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -8.729 2.86 -0.365
+    angles 9.407 -124.674 -10.319
+   }
+   {
+    components {
+     MeshObject "{668B02AE8DF31FEF}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords -7.222 2.093 -2.769
+    angles 9.407 -124.674 -17.4
+   }
+   {
+    components {
+     MeshObject "{668B02AE7043F158}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 11.94 -2.599 -5.977
+    angles 13.587 -89.548 -3.095
+   }
+   {
+    components {
+     MeshObject "{668B02AE7043F158}" {
+      Object "{5F0D3D7FD51C71DB}Assets/Structures/Military/Fortifications/DirtMounds/DirtCover_01_long_03.xob"
+     }
+    }
+    coords 11.81 -3.032 -9.111
+    angles 13.587 -89.548 -13.243
+   }
+  }
+  GenericEntity : "{0E9250157E5C64BF}Prefabs/Vehicles/Ships/Dropship/VehParts/Dropship_Engine_L.et" {
+   coords -9.212 2.751 -1.848
+   angles 1.13 -9.015 -66.216
+  }
+  GenericEntity : "{738ABCED1BCF5826}Prefabs/Vehicles/Ships/Dropship/VehParts/Dropship_Engine_R.et" {
+   coords 13.348 -2.428 -5.846
+   angles -44.944 -40.534 14.456
+  }
+ }
+}
 GenericEntity : "{172D03072FE6ECAB}Prefabs/Compositions/Slotted/SlotRoadMedium/Barricade_M_US_01.et" {
  coords 4895.621 27.259 11471.862
  angles 0 177.613 0
